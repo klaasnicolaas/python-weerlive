@@ -23,7 +23,6 @@ dependencies = [
   "aiohttp>=3.0.0",
   "mashumaro>=3.11,<4.0.0",
   "yarl>=1.6.0",
-  "orjson>=3.9.10,<4.0.0",
 ]
 
 [project.urls]
@@ -88,7 +87,7 @@ fixture-parentheses = false
 
 [tool.ruff.lint.flake8-type-checking]
 runtime-evaluated-base-classes = [
-  "mashumaro.mixins.orjson.DataClassORJSONMixin",
+  "mashumaro.mixins.json.DataClassJSONMixin",
 ]
 
 [tool.ruff.lint.isort]
