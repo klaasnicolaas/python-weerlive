@@ -7,7 +7,7 @@ from datetime import datetime, time
 
 from mashumaro import field_options
 from mashumaro.config import BaseConfig
-from mashumaro.mixins.orjson import DataClassORJSONMixin
+from mashumaro.mixins.json import DataClassJSONMixin
 from mashumaro.types import SerializationStrategy
 
 
@@ -36,7 +36,7 @@ class TimeStrategy(SerializationStrategy):
 
 
 @dataclass
-class Weather(DataClassORJSONMixin):
+class Weather(DataClassJSONMixin):
     """Object representing an Weather model.
 
     Attributes

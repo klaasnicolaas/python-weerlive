@@ -33,6 +33,7 @@ async def test_weather_data(
     assert weather == snapshot
 
     assert weather.to_json() == snapshot
+    assert type(weather).from_json(weather.to_json()) == weather
     assert weather.alarm is False
     assert weather.alarm_message is None
 
@@ -56,4 +57,5 @@ async def test_weather_alarm_data(
     weather: Weather = await weerlive_client.weather()
     assert weather == snapshot
     assert weather.to_json() == snapshot
+    assert type(weather).from_json(weather.to_json()) == weather
     assert weather.alarm is True
